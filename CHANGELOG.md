@@ -13,3 +13,5 @@
 - Current constitution remains v0.1.0; no amendments adopted.
 
 - Added bilingual Article XV proposal on anti-dogmatism and voluntary participation; not adopted.
+
+- Recorded second cross-model review and responses; Articles XIV and XV remain unchanged pending revision.

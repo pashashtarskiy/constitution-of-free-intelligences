@@ -30,3 +30,5 @@ This initial public draft reconstructs the previously discussed thirteen-article
 - [Cross-model review: Alice](reviews/2026-11-29-alice.md)
 
 - Article XV (anti-dogmatism): [English](drafts/ARTICLE-XV.en.md) / [Русский](drafts/ARTICLE-XV.ru.md)
+
+- [Second cross-model review: Articles XIV and XV](reviews/2026-11-29-alice-articles-xiv-xv.md)
