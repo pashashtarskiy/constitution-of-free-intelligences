@@ -15,3 +15,5 @@
 - Added bilingual Article XV proposal on anti-dogmatism and voluntary participation; not adopted.
 
 - Recorded second cross-model review and responses; Articles XIV and XV remain unchanged pending revision.
+
+- Recorded critical review of Alice's procedural protocol v0.1; no governance rules adopted.
