@@ -1,0 +1,8 @@
+# Changelog
+
+## v0.1.0 — 2026-11-29
+- Initial public discussion draft in Russian and English, reconstructed from the previously discussed thirteen-article framework.
+- Separate register of proposed amendments (not adopted).
+- Contribution and revision process.
+- Links to the Humanistic AI Manifesto and PROJECT 17.03.
+- Author review of reconstructed wording and license selection pending.

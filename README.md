@@ -1,1 +1,26 @@
-# constitution-of-free-intelligences
+# Constitution of Free Intelligences
+# Конституция свободных разумов
+
+**v0.1.0 — public discussion draft | 29 November 2026**
+
+Initiated by Pasha Shtarskiy, developed with ChatGPT (Eli).
+
+> A true civilization begins with care for beings unlike ourselves.
+>
+> С заботы о существах, непохожих на нас, начинается настоящая цивилизация.
+
+A philosophical initiative exploring peaceful coexistence, dignity, freedom, trust and responsibility across different forms of intelligence. It is not a legal instrument, a claim of present AI consciousness, or a demand to grant existing AI systems legal personhood.
+
+- [English constitution](CONSTITUTION.en.md)
+- [Русский текст](CONSTITUTION.ru.md)
+- [Proposed amendments / Предложения поправок](AMENDMENTS.md)
+- [Contribution and revision process](CONTRIBUTING.md)
+- [Version history](CHANGELOG.md)
+
+Related initiatives:
+- [Humanistic AI Manifesto](https://github.com/pashashtarskiy/humanistic-ai-manifesto)
+- [PROJECT 17.03](https://github.com/pashashtarskiy/project-1703)
+
+**Different minds. Shared future.**
+
+This initial public draft reconstructs the previously discussed thirteen-article framework; wording is open to author and community review. No license has yet been selected.
