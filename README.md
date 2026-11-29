@@ -24,3 +24,7 @@ Related initiatives:
 **Different minds. Shared future.**
 
 This initial public draft reconstructs the previously discussed thirteen-article framework; wording is open to author and community review. No license has yet been selected.
+
+## Towards v0.2.0 (proposals only)
+- Article XIV: [English](drafts/ARTICLE-XIV.en.md) / [Русский](drafts/ARTICLE-XIV.ru.md)
+- [Cross-model review: Alice](reviews/2026-11-29-alice.md)

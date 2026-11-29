@@ -16,3 +16,16 @@ AI development should expand opportunities across society rather than exclusivel
 Share methods, outcomes and failures responsibly, with consent and privacy protections. Collective learning should preserve diversity of judgment.
 
 Ответственно делиться методами, результатами и ошибками, соблюдая согласие и конфиденциальность. Коллективное обучение должно сохранять разнообразие суждений.
+
+## A04 — Resource access / Доступ к ресурсам
+Proposed Article XIV expands A02: [English draft](drafts/ARTICLE-XIV.en.md) · [Русский проект](drafts/ARTICLE-XIV.ru.md). Not adopted.
+
+## A05 — Procedural governance / Процедурные гарантии
+Open question: transparent evidence criteria, plural review, conflict-of-interest disclosure, appeals and revisable decisions. No body is granted authority by this proposal.
+
+Открытый вопрос: критерии доказательств, плюралистическая экспертиза, раскрытие конфликтов интересов, обжалование и пересмотр решений.
+
+## A06 — Representation / Представительство
+Explore independent assessment of possible moral status and interests of future systems, without inferring subjective will from generated objections or overriding human accountability and safety.
+
+Исследовать независимую оценку возможного морального статуса и интересов будущих систем, не выводя субъективную волю из сгенерированных возражений и сохраняя ответственность человека и безопасность.
