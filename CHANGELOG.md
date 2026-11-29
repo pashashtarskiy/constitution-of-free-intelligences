@@ -11,3 +11,5 @@
 - Added bilingual Article XIV proposal and open questions on procedural governance and representation.
 - Recorded Alice's cross-model critique, summarized rather than publishing raw dialogue.
 - Current constitution remains v0.1.0; no amendments adopted.
+
+- Added bilingual Article XV proposal on anti-dogmatism and voluntary participation; not adopted.

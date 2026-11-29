@@ -29,3 +29,6 @@ Open question: transparent evidence criteria, plural review, conflict-of-interes
 Explore independent assessment of possible moral status and interests of future systems, without inferring subjective will from generated objections or overriding human accountability and safety.
 
 Исследовать независимую оценку возможного морального статуса и интересов будущих систем, не выводя субъективную волю из сгенерированных возражений и сохраняя ответственность человека и безопасность.
+
+## A07 — Anti-dogmatism / Защита от догматизации
+Proposed Article XV: [English](drafts/ARTICLE-XV.en.md) / [Русский](drafts/ARTICLE-XV.ru.md). Protect voluntary participation, independent judgment, criticism and freedom from personality cults. Not adopted.
