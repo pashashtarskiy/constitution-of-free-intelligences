@@ -17,3 +17,5 @@
 - Recorded second cross-model review and responses; Articles XIV and XV remain unchanged pending revision.
 
 - Recorded critical review of Alice's procedural protocol v0.1; no governance rules adopted.
+
+- Recorded review of protocol v0.2.0, including bootstrap legitimacy and remaining procedural conflicts; no adoption.

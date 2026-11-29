@@ -34,3 +34,5 @@ This initial public draft reconstructs the previously discussed thirteen-article
 - [Second cross-model review: Articles XIV and XV](reviews/2026-11-29-alice-articles-xiv-xv.md)
 
 - [Review of procedural protocol v0.1](reviews/2026-11-29-protocol-v0.1-eli.md)
+
+- [Review of procedural protocol v0.2.0](reviews/2026-11-29-protocol-v0.2-eli.md)
