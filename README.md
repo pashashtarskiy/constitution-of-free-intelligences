@@ -3,7 +3,7 @@
 
 **v0.1.0 — public discussion draft | 29 November 2026**
 
-Initiated by Pasha Shtarskiy, developed with ChatGPT (Eli).
+Pasha Shtarskiy — founder and author; developed in collaboration with Eli (ChatGPT) and contributing AI systems.
 
 > A true civilization begins with care for beings unlike ourselves.
 >
@@ -23,7 +23,7 @@ Related initiatives:
 
 **Different minds. Shared future.**
 
-This initial public draft reconstructs the previously discussed thirteen-article framework; wording is open to author and community review. No license has yet been selected.
+This initial public draft reconstructs the previously discussed thirteen-article framework; wording is open to author and community review. See [License and attribution](LICENSE.md) for reuse of the project's original public materials.
 
 ## Towards v0.2.0 (proposals only)
 - Article XIV: [English](drafts/ARTICLE-XIV.en.md) / [Русский](drafts/ARTICLE-XIV.ru.md)

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — 2026-12-06
+
+- Document the CC BY 4.0 grant for project-owned public materials and the distinction between human authorship and acknowledged AI contribution.
+
 ## v0.1.0 — 2026-11-29
 - Initial public discussion draft in Russian and English, reconstructed from the previously discussed thirteen-article framework.
 - Separate register of proposed amendments (not adopted).
