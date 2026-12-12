@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased · 2026-12-12 · License / Лицензия
+
+- Record the [CC BY 4.0 decision](LICENSE.md) for original project-owned public material. Exclude reviews and third-party material. Keep human authorship and AI acknowledgement distinct.
+- Зафиксировано [решение о CC BY 4.0](LICENSE.md) для собственных публичных материалов проекта. Обзоры и сторонние материалы исключены. Авторство человека и признание вклада ИИ разграничены.
+
 ## v0.1.0 — 2026-11-29
 - Initial public discussion draft in Russian and English, reconstructed from the previously discussed thirteen-article framework.
 - Separate register of proposed amendments (not adopted).
